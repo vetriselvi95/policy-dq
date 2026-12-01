@@ -45,12 +45,8 @@ $RECYCLE.BIN/
 
 # ── Logs and runtime output ───────────────────────────────────────────────────
 *.log
-git-*.txt
-build-output.txt
-test-output.txt
-test-out.txt
-test-err.txt
-path-check.txt
+*.txt
+*.tmp
 
 # ── Report output (generated at runtime, not source) ─────────────────────────
 validation-report.json
