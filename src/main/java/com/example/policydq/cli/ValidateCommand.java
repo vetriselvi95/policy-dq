@@ -35,7 +35,7 @@ import picocli.CommandLine.Spec;
  * The {@code validate} subcommand. Loads data + rules, runs the engine,
  * writes reports, and returns an exit code reflecting the worst finding.
  */
-@Command(name = "validate", description = "Validate a data file against a rules file.", mixinStandardHelpOptions = true)
+@Command(name = "validate", description = "Validate a data file against a rules file.", mixinStandardHelpOptions = true, exitCodeOnInvalidInput = 3)
 public class ValidateCommand implements Callable<Integer> {
 
     private static final Logger log = LoggerFactory.getLogger(ValidateCommand.class);

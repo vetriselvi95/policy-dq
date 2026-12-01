@@ -29,8 +29,8 @@ public class McpRuleLoader implements RuleLoader {
         this.parser = new RuleParser();
     }
 
-    /** Package-private constructor for testing with a mock client. */
-    McpRuleLoader(McpClient client, RuleParser parser) {
+    /** Constructor for testing with a mock client. */
+    public McpRuleLoader(McpClient client, RuleParser parser) {
         this.client = client;
         this.parser = parser;
     }
