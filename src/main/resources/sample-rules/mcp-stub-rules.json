@@ -1,0 +1,8 @@
+{
+  "rules": [
+    {"id": "required-id",   "type": "REQUIRED",      "field": "id",    "severity": "ERROR", "message": "Customer id is required"},
+    {"id": "required-name", "type": "REQUIRED",       "field": "name",  "severity": "ERROR", "message": "Customer name is required"},
+    {"id": "unique-id",     "type": "UNIQUENESS",     "field": "id",    "severity": "ERROR", "message": "Customer id must be unique"},
+    {"id": "score-range",   "type": "NUMERIC_RANGE",  "field": "score", "min": 0, "max": 100, "severity": "WARNING", "message": "Score should be between 0 and 100"}
+  ]
+}

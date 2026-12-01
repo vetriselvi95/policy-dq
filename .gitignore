@@ -1,0 +1,66 @@
+# ── Maven build output ────────────────────────────────────────────────────────
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# ── Maven wrapper jar (downloaded on first run, not committed) ────────────────
+.mvn/wrapper/maven-wrapper.jar
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# VS Code / Kiro
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/
+nbbuild/
+nbdist/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ── Logs and runtime output ───────────────────────────────────────────────────
+*.log
+git-*.txt
+build-output.txt
+test-output.txt
+test-out.txt
+test-err.txt
+path-check.txt
+
+# ── Report output (generated at runtime, not source) ─────────────────────────
+validation-report.json
+validation-report.md
+
+# ── Node.js (MCP stub server) ─────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# ── Secrets and local config ──────────────────────────────────────────────────
+.env
+*.env

@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {"id": "required-id",    "type": "REQUIRED",       "field": "id",    "severity": "ERROR", "message": "Customer id is required"},
+    {"id": "required-name",  "type": "REQUIRED",       "field": "name",  "severity": "ERROR", "message": "Customer name is required"},
+    {"id": "required-email", "type": "REQUIRED",       "field": "email", "severity": "ERROR", "message": "Customer email is required"},
+    {"id": "type-age",       "type": "TYPE",           "field": "age",   "expectedType": "INTEGER", "severity": "ERROR", "message": "Age must be an integer"},
+    {"id": "email-format",   "type": "REGEX",          "field": "email", "pattern": "^[\\w.+-]+@[\\w-]+\\.[\\w.]+$", "severity": "ERROR", "message": "Email is not a valid address"},
+    {"id": "score-range",    "type": "NUMERIC_RANGE",  "field": "score", "min": 0, "max": 100, "severity": "ERROR", "message": "Score must be between 0 and 100"},
+    {"id": "unique-id",      "type": "UNIQUENESS",     "field": "id",    "severity": "ERROR", "message": "Customer id must be unique"}
+  ]
+}

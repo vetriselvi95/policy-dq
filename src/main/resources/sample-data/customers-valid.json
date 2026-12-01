@@ -1,0 +1,7 @@
+[
+  {"id": "1", "name": "Alice Smith",  "email": "alice@example.com", "age": "30", "country": "US", "score": "85.5"},
+  {"id": "2", "name": "Bob Jones",    "email": "bob@example.com",   "age": "25", "country": "UK", "score": "72.0"},
+  {"id": "3", "name": "Carol White",  "email": "carol@example.com", "age": "45", "country": "CA", "score": "91.3"},
+  {"id": "4", "name": "Dave Brown",   "email": "dave@example.com",  "age": "33", "country": "AU", "score": "68.0"},
+  {"id": "5", "name": "Eve Davis",    "email": "eve@example.com",   "age": "28", "country": "US", "score": "77.8"}
+]
